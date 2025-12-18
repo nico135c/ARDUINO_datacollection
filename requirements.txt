@@ -1,0 +1,5 @@
+pyserial
+psycopg2-binary
+numpy
+joblib
+scikit-learn
